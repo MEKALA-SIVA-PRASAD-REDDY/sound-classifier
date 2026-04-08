@@ -1,0 +1,5 @@
+{
+  "name": "AI Sound Intelligence",
+  "description": "An advanced audio analysis platform that visualizes sound, classifies environmental noise, and provides AI-driven environmental insights.",
+  "requestFramePermissions": ["microphone"]
+}
